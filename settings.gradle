@@ -1,0 +1,5 @@
+rootProject.name = "guomota-app-corrida"
+include 'application'
+include 'domain'
+include 'adapters'
+include 'config'
